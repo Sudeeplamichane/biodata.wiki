@@ -1,0 +1,2 @@
+Welcome to the biodata wiki!
+Its me sudeep lamichhane. This is my biodata if you want to know me open this website.![Sudeep Lamichahne](file:///C:/Users/user/Desktop/computer%20workshop/final%20photos/sudeep.jpg)
